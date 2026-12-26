@@ -11,9 +11,9 @@ as $$
 declare
   reservation_id uuid;
 begin
-  if p_extras is null or cardinality(p_extras) > 3
+  if p_extras is null or cardinality(p_extras) > 4
     or array_ndims(p_extras) > 1
-    or not (p_extras <@ array['Campfire','Indoor games','Outdoor games'])
+    or not (p_extras <@ array['Campfire','Alcohol','Indoor games','Outdoor games'])
     or cardinality(p_extras) <> (select count(distinct item) from unnest(p_extras) as t(item))
   then
     raise exception 'Invalid additional features';
@@ -30,3 +30,4 @@ revoke all on function public.reserve_with_extras(text,text,text,integer,date,da
 grant execute on function public.reserve_with_extras(text,text,text,integer,date,date,smallint[],numeric,text[]) to anon, authenticated;
 notify pgrst, 'reload schema';
 commit;
+

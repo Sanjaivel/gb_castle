@@ -1,0 +1,8 @@
+{
+  "name": "gb-castle",
+  "main": "cloudflare/worker.mjs",
+  "compatibility_date": "2026-01-01",
+  "keep_vars": true,
+  "build": { "command": "node cloudflare/build.mjs" },
+  "assets": { "directory": "./dist" }
+}

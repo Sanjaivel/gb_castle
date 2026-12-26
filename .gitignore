@@ -1,5 +1,8 @@
 .impeccable-cache/
 /supabase-config.js
+/dist/
+/.wrangler/
+.dev.vars*
 .env
 .env.*
 !.env.example

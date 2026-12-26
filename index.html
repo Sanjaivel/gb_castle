@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en" data-type="place">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Reserve a full floor at GB Castle in Yelagiri. Choose between the air conditioned and non AC villas.">
+  <meta name="theme-color" content="#f3f5f8">
+  <meta name="site-kind" content="other">
+  <meta name="page-kind" content="place">
+  <meta name="page-type" content="place">
+  <meta property="og:title" content="GB Castle | Stay together in Yelagiri">
+  <meta property="og:description" content="Choose your dates and reserve one or more full floors at GB Castle.">
+  <meta property="og:image" content="https://drive.google.com/thumbnail?id=1a6kJOPxcTKeFy7a6IH5KOYz3EDCXXn-n&amp;sz=w1600">
+  <title>GB Castle | Stay together in Yelagiri</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=25">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js" integrity="sha384-52qrr4g2otI6DO3GY9aVkrMvpcIQmZsUFXzMF3SqV/x7cWDxfdXmNBaNj1lio1MV" crossorigin="anonymous" defer></script>
+  <script src="supabase-config.js?v=1" defer></script>
+  <script src="script.js?v=24" defer></script>
+</head>
+<body>
+  <!-- Design guidance adapted from Unslop by Damir Sokolovsky, CC BY 4.0. -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="GB Castle home">GB Castle</a>
+    <h1 id="hero-title"><span>Stay in the Yelagiri hills.</span> <span>Bring your favourite people.</span></h1>
+    <div class="header-actions">
+      <a class="header-button" href="#booking">Book a stay <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 17 17 3M4 3h13v13"/></svg></a>
+      <button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false">Menu <i aria-hidden="true"></i></button>
+      <nav id="site-menu" aria-label="Main navigation" hidden>
+        <a href="#top">Home</a>
+        <a href="#booking">Book a stay</a>
+        <a href="#pictures">Gallery</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="tour" aria-labelledby="hero-title">
+      <div class="hero">
+        <div class="scene">
+          <img class="hero-image" fetchpriority="high" src="property/9.jpg" alt="Villa beside the trees in Yelagiri">
+        </div>
+        <button type="button" class="scene-link" aria-label="Open featured photo in gallery">
+          <span>The villas</span>
+          <svg width="36" height="36" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 27 27 5M6 5h21v21"/></svg>
+        </button>
+        <div class="slides">
+          <span aria-live="polite">01</span><i aria-hidden="true"><b></b></i>04
+          <button type="button" aria-label="Previous photo" data-step="-1"><svg width="24" height="20" viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 10h19m-7-7 7 7-7 7"/></svg></button>
+          <button type="button" aria-label="Next photo" data-step="1"><svg width="24" height="20" viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 10h19m-7-7 7 7-7 7"/></svg></button>
+        </div>
+        <div class="photo-strip">
+          <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13Z"/><circle cx="12" cy="9" r="2.8"/></svg>Yelagiri, Tamil Nadu</span>
+          <a href="#booking">Explore stays <svg width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 1v15m-6-6 6 6 6-6"/></svg></a>
+          <a href="#pictures"><svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path d="M0 0h6v6H0zm8 0h6v6H8zM0 8h6v6H0zm8 0h6v6H8z"/></svg>Gallery (15)</a>
+        </div>
+      </div>
+    </section>
+    <section class="booking-section" id="booking" aria-labelledby="booking-title">
+      <div class="section-intro">
+        <h2 id="booking-title">Choose your floor</h2>
+        <p>Each floor has two rooms. The nightly rate covers both. Choose up to four floors across the two villas.</p>
+      </div>
+      <form class="date-grid" aria-label="Stay details">
+        <label><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6m10-6v6M3 11h18"/></svg><span>Check in<input type="date" id="checkin" aria-describedby="date-error" required></span></label>
+        <label><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6m10-6v6M3 11h18"/></svg><span>Check out<input type="date" id="checkout" aria-describedby="date-error" required></span></label>
+        <label><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M2 21v-3a7 6 0 0 1 14 0v3M16 4a4 4 0 0 1 0 7m2 2q5 1 4 8"/></svg><span>Guests<input type="number" id="guests" value="2" min="1" step="1" inputmode="numeric" aria-describedby="guest-error" required></span></label>
+        <button class="button button-dark" type="submit">Check availability <svg width="24" height="20" viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 10h19m-7-7 7 7-7 7"/></svg></button>
+      </form>
+      <div class="messages"><p class="error" id="guest-error" role="alert"></p><p class="error" id="date-error" role="alert"></p></div>
+      <div class="booking-layout" id="villas">
+        <div class="booking-main">
+          <p id="availability-status" role="status"></p>
+          <div class="villa-grid">
+            <article class="villa-card">
+              <div class="villa-heading"><div><p class="villa-label">Villa 01</p><h4>Air conditioned</h4></div></div>
+              <p class="villa-description">Two floors · Four rooms</p>
+              <label class="floor-row"><input type="checkbox" name="floor" data-floor-id="1" data-villa="AC villa" data-floor="Ground floor" aria-label="AC villa, ground floor, two rooms"><span><b>Ground floor</b><small>2 rooms</small></span><i aria-hidden="true">＋</i></label>
+              <label class="floor-row"><input type="checkbox" name="floor" data-floor-id="2" data-villa="AC villa" data-floor="Upper floor" aria-label="AC villa, upper floor, two rooms"><span><b>Upper floor</b><small>2 rooms</small></span><i aria-hidden="true">＋</i></label>
+            </article>
+            <article class="villa-card">
+              <div class="villa-heading"><div><p class="villa-label">Villa 02</p><h4>Non AC</h4></div></div>
+              <p class="villa-description">Two floors · Four rooms</p>
+              <label class="floor-row"><input type="checkbox" name="floor" data-floor-id="3" data-villa="Non AC villa" data-floor="Ground floor" aria-label="Non AC villa, ground floor, two rooms"><span><b>Ground floor</b><small>2 rooms</small></span><i aria-hidden="true">＋</i></label>
+              <label class="floor-row"><input type="checkbox" name="floor" data-floor-id="4" data-villa="Non AC villa" data-floor="Upper floor" aria-label="Non AC villa, upper floor, two rooms"><span><b>Upper floor</b><small>2 rooms</small></span><i aria-hidden="true">＋</i></label>
+            </article>
+          </div>
+          <section class="extras" aria-labelledby="extras-title">
+            <header><h3 id="extras-title">Additional features</h3><span>Optional</span></header>
+            <div class="extras-grid">
+              <label><input type="checkbox" name="extra" value="Campfire"><span><b>Campfire</b><small>An evening by the fire under the stars.</small></span></label>
+              <label><input type="checkbox" name="extra" value="Alcohol"><span><b>Alcohol</b><small>Permission to enjoy drinks on the property.</small></span></label>
+              <label><input type="checkbox" name="extra" value="Indoor games"><span><b>Indoor games</b><small>Carrom, board games and cards.</small></span></label>
+              <label><input type="checkbox" name="extra" value="Outdoor games"><span><b>Outdoor games</b><small>Badminton, cricket and lawn space.</small></span></label>
+            </div>
+            <p>Requests are subject to availability. The property will confirm any extra charges.</p>
+          </section>
+        </div>
+        <aside class="booking-summary" aria-labelledby="summary-title">
+          <p class="eyebrow">Reservation summary</p>
+          <h3 id="summary-title">Your stay</h3>
+          <dl class="summary-details">
+            <div><dt>Dates</dt><dd id="summary-dates">Choose dates</dd></div>
+            <div><dt>Guests</dt><dd id="summary-guests">2 guests</dd></div>
+            <div><dt>Rooms</dt><dd id="room-count" role="status" aria-live="polite">0 selected</dd></div>
+            <div><dt>Requests</dt><dd id="summary-extras" aria-live="polite">None</dd></div>
+            <div><dt>Per night</dt><dd id="nightly">Select a floor</dd></div>
+            <div><dt id="total-label">Stay total</dt><dd id="stay-total" aria-live="polite">—</dd></div>
+          </dl>
+          <p class="summary-helper" id="summary-selection">Choose a floor to see it here.</p>
+          <button class="button button-dark" id="check-availability" disabled>Review your stay <span aria-hidden="true">↗</span></button>
+          <p class="error" id="selection-error" role="alert"></p>
+          <p class="summary-note">Available floors are confirmed instantly when you book.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="pictures" aria-labelledby="gallery-title">
+      <div class="gallery-heading"><h2 id="gallery-title">Around GB Castle</h2></div>
+      <div class="gallery-grid">
+        <button type="button"><img src="property/11.jpg" alt="Both villas at the foot of the hill" loading="lazy"></button>
+        <button type="button"><img src="property/8.jpg" alt="Bedroom opening onto the balcony" loading="lazy"></button>
+        <button type="button"><img src="property/14.jpg" alt="Wooded hillside seen from the landing" loading="lazy"></button>
+        <button type="button"><img src="property/7.jpg" alt="Lounge with wicker seating" loading="lazy"></button>
+        <button type="button"><img src="property/0.jpg" alt="Tiled balcony overlooking the fields" loading="lazy"></button>
+        <button type="button" hidden><img src="property/12.jpg" alt="Bedroom with a ceiling fan" loading="lazy"></button>
+        <button type="button" hidden><img src="property/9.jpg" alt="Villa beside the trees in Yelagiri" loading="lazy"></button>
+        <button type="button" hidden><img src="property/2.jpg" alt="Bedroom with a dressing mirror" loading="lazy"></button>
+        <button type="button" hidden><img src="property/1.jpg" alt="Stairway between floors" loading="lazy"></button>
+        <button type="button" hidden><img src="property/10.jpg" alt="View of the garden from the veranda" loading="lazy"></button>
+        <button type="button" hidden><img src="property/3.jpg" alt="Bedroom with ceiling lights" loading="lazy"></button>
+        <button type="button" hidden><img src="property/15.jpg" alt="Balcony with glass railings" loading="lazy"></button>
+        <button type="button" hidden><img src="property/5.jpg" alt="Ground floor hallway" loading="lazy"></button>
+        <button type="button" hidden><img src="property/4.jpg" alt="Double bed beside the window" loading="lazy"></button>
+        <button type="button" hidden><img src="property/13.jpg" alt="Side view of the villa" loading="lazy"></button>
+      </div>
+      <button class="more" type="button" aria-expanded="false">View all 15 photos</button>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#top" aria-label="GB Castle home">GB Castle</a>
+    <address class="footer-contact">
+      <a href="tel:+918939545789">+91 89395 45789</a>
+      <a href="mailto:gbcastle2018@gmail.com">gbcastle2018@gmail.com</a>
+      <a href="https://maps.app.goo.gl/vjoc9oGTJFvL5mZx9?g_st=aw" target="_blank" rel="noopener noreferrer" aria-label="Get directions to GB Castle on Google Maps">Get directions <span aria-hidden="true">&nbsp;↗</span></a>
+    </address>
+  </footer>
+  <dialog id="viewer" aria-label="Property photos"><button type="button" aria-label="Close gallery" class="dialog-close">×</button><img alt=""><div class="slides"><button type="button" aria-label="Previous photo" data-step="-1"><svg width="24" height="20" viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 10h19m-7-7 7 7-7 7"/></svg></button><button type="button" aria-label="Next photo" data-step="1"><svg width="24" height="20" viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 10h19m-7-7 7 7-7 7"/></svg></button><span aria-live="polite"></span></div></dialog>
+  <dialog id="availability-dialog">
+    <button class="dialog-close" id="close-dialog" type="button" aria-label="Close">×</button>
+    <p class="eyebrow">Confirm your stay</p><h2>Your stay</h2><p id="dialog-selection"></p>
+    <p id="dialog-total"></p>
+    <form id="reservation-form" class="reservation-form">
+      <label class="field"><span>Full name</span><input id="guest-name" name="guest_name" autocomplete="name" required></label>
+      <label class="field"><span>Email</span><input id="guest-email" name="guest_email" type="email" autocomplete="email" required></label>
+      <label class="field"><span>Phone</span><input id="guest-phone" name="guest_phone" type="tel" autocomplete="tel" required></label>
+      <p id="booking-message" class="error" role="status" aria-live="polite"></p>
+      <button class="button button-dark" id="confirm-booking" type="submit">Confirm booking</button>
+    </form>
+    <button class="dialog-back" id="dialog-back" type="button">Back to dates</button>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "GB Castle Manager",
+    "slug": "gb-castle-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.gbcastle.manager"
+    },
+    "android": {
+      "package": "com.gbcastle.manager",
+      "adaptiveIcon": {
+        "backgroundColor": "#B7F2E5",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "@react-native-community/datetimepicker",
+      "expo-status-bar",
+      "expo-font",
+      "expo-notifications"
+    ]
+  }
+}

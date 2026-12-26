@@ -1,0 +1,14 @@
+.impeccable-cache/
+/supabase-config.js
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+google-services.json
+*firebase-adminsdk*.json
+supabase/.temp/
+supabase/.branches/
+/gb-castle-*.mp4
+
